@@ -1,0 +1,6 @@
+[submodule "lib/ssd1351"]
+	path = lib/ssd1351
+	url = https://github.com/Kittenmage42/ssd1351
+[submodule "lib/picomaplib"]
+	path = lib/picomaplib
+	url = https://github.com/kittenmage42/picomaplib
